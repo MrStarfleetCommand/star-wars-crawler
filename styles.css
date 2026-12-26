@@ -49,6 +49,7 @@ body {
 	margin: 6rem 7rem;
 	width: 100%;
 
+	&,
 	div,
 	input,
 	textarea {
