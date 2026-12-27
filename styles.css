@@ -131,8 +131,8 @@ a {
 
 /* Top element */
 #top {
-	font-size: 1.4em;
-	margin-bottom: 1.5rem;
+	font-size: 1.3em;
+	margin-bottom: 0.75rem;
 	text-shadow: 0 0 0.8em;
 	transition-property: font-size;
 }
