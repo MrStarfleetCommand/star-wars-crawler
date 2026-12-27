@@ -116,6 +116,7 @@ cite {
 }
 
 a {
+	color: LinkText;
 	text-decoration: none;
 	transition-property: filter;
 
