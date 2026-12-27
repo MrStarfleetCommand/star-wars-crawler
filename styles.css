@@ -44,17 +44,15 @@ body {
 	}
 }
 
-#start-screen {
+#container {
 	font-size: 2.5rem;
 	margin: 6rem 7rem;
 	width: 100%;
 
 	&,
-	div,
-	input,
-	textarea {
+	div {
 		transition-duration: 0.2s;
-		transition-property: filter, font-size, margin, text-shadow;
+		transition-property: font-size, margin;
 	}
 
 	.active > & {
@@ -112,6 +110,14 @@ body {
 
 cite {
 	font-style: normal;
+}
+
+a,
+input,
+textarea {
+	text-decoration: none;
+	transition-duration: 0.2s;
+	transition-property: filter, text-shadow;
 }
 
 /* Start screen top */
@@ -333,13 +339,13 @@ textarea {
 
 /* Responsive formatting */
 @media (max-width: 1280px) {
-	#start-screen {
+	#container {
 		font-size: 2rem;
 	}
 }
 
 @media (max-width: 960px) {
-	#start-screen {
+	#container {
 		margin: 2rem;
 	}
 }
