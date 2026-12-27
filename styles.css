@@ -44,19 +44,19 @@ body {
 	}
 }
 
+a,
+input,
+textarea,
+#container,
+#top {
+	transition-duration: 0.2s;
+}
+
 #container {
 	font-size: 1.8rem;
 	margin: 6rem 7rem;
 	transition-property: font-size, margin;
 	width: 100%;
-
-	&,
-	a,
-	input,
-	textarea,
-	#top {
-		transition-duration: 0.2s;
-	}
 
 	.active > & {
 		display: none;
@@ -132,6 +132,7 @@ a {
 /* Top element */
 #top {
 	font-size: 1.4em;
+	margin-bottom: 1.5rem;
 	text-shadow: 0 0 0.8em;
 	transition-property: font-size;
 }
@@ -153,7 +154,7 @@ label {
 	display: inline-block;
 	font-size: 0.76em;
 	margin-left: 1rem;
-	padding-bottom: 0.75em;
+	padding-bottom: 0.75rem;
 }
 
 input,
