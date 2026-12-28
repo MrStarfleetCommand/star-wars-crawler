@@ -31,9 +31,6 @@ body {
 	font-family: 'Franklin Gothic', sans-serif;
 	margin: 0;
 	min-height: 100svh;
-	text-align: justify;
-	text-justify: inter-character;
-	word-spacing: 0.24em;
 }
 
 .active {
@@ -45,6 +42,13 @@ body {
 	#text-crawl {
 		animation-play-state: running;
 	}
+}
+
+p,
+textarea {
+	text-align: justify;
+	text-justify: inter-character;
+	word-spacing: 0.24em;
 }
 
 a,
@@ -249,11 +253,10 @@ textarea {
 	letter-spacing: -0.02em;
 	line-height: 1.32;
 	opacity: 0;
-	text-justify: auto;
+	text-align: justify;
 	text-shadow: 0 0 0.057em;
 	transform: translate(-0.01em, 0);
 	width: 13.4em;
-	word-spacing: initial;
 }
 
 /* Star Wars */
