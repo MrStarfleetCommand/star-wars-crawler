@@ -91,16 +91,6 @@ textarea,
 	width: 100%;
 }
 
-.header {
-	font-family: 'Univers', sans-serif;
-	font-weight: bold;
-	text-transform: uppercase;
-}
-
-.center {
-	text-align: center;
-}
-
 .inter-character-justify {
 	text-align: justify;
 	text-justify: inter-character;
@@ -133,14 +123,17 @@ a {
 #top {
 	font-size: 1.3em;
 	margin-bottom: 0.75rem;
+	text-align: center;
 	text-shadow: 0 0 0.8em;
 	transition-property: font-size;
 }
 
-h1.header {
+h1 {
+	font-family: 'Univers', sans-serif;
 	font-size: 3em;
 	letter-spacing: 0.1em;
 	margin: 0;
+	text-transform: uppercase;
 	transform: translate(0.05em, 0);
 }
 
@@ -284,11 +277,19 @@ textarea {
 	width: 14.72em;
 }
 
-#text-crawl > .header {
+#episode {
+	text-align: center;
+}
+
+#title {
+	font-family: 'Univers', sans-serif;
 	font-size: 2.43em;
+	font-weight: bold;
 	letter-spacing: 0.05em;
 	margin-block: 0.34em;
+	text-align: center;
 	text-indent: 0.05em;
+	text-transform: uppercase;
 }
 
 #text-crawl > p {
