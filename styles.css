@@ -61,6 +61,14 @@ textarea,
 	.active > & {
 		display: none;
 	}
+
+	@media (width <= 1280px) {
+		font-size: 1.5rem;
+	}
+
+	@media (width <= 960px) {
+		margin: 2rem;
+	}
 }
 
 #viewbox {
@@ -89,16 +97,6 @@ textarea,
 	justify-content: center;
 	position: absolute;
 	width: 100%;
-}
-
-.header {
-	font-family: 'Univers', sans-serif;
-	font-weight: bold;
-	text-transform: uppercase;
-}
-
-.center {
-	text-align: center;
 }
 
 .inter-character-justify {
@@ -133,14 +131,25 @@ a {
 #top {
 	font-size: 1.3em;
 	margin-bottom: 0.75rem;
+	text-align: center;
 	text-shadow: 0 0 0.8em;
 	transition-property: font-size;
+
+	@media (width <= 640px) {
+		font-size: 1em;
+	}
+
+	@media (width <= 320px) {
+		font-size: 0.76em;
+	}
 }
 
-h1.header {
+h1 {
+	font-family: 'Univers', sans-serif;
 	font-size: 3em;
 	letter-spacing: 0.1em;
 	margin: 0;
+	text-transform: uppercase;
 	transform: translate(0.05em, 0);
 }
 
@@ -160,16 +169,15 @@ label {
 input,
 textarea {
 	background-color: #000000;
-	border-color: currentColor;
+	border: 0.3rem solid currentColor;
 	border-radius: 1.5rem;
-	border-style: solid;
-	border-width: 0.3rem;
 	display: block;
 	padding: 1rem;
 	transition-property: filter;
 }
 
-.field {
+input[type="text"],
+textarea {
 	color: var(--gold);
 	filter: drop-shadow(0 0 0.2rem var(--gold));
 	font-family: 'Franklin Gothic', sans-serif;
@@ -284,11 +292,19 @@ textarea {
 	width: 14.72em;
 }
 
-#text-crawl > .header {
+#episode {
+	text-align: center;
+}
+
+#title {
+	font-family: 'Univers', sans-serif;
 	font-size: 2.43em;
+	font-weight: bold;
 	letter-spacing: 0.05em;
 	margin-block: 0.34em;
+	text-align: center;
 	text-indent: 0.05em;
+	text-transform: uppercase;
 }
 
 #text-crawl > p {
@@ -349,30 +365,5 @@ textarea {
 		mask-position: top;
 		opacity: 1;
 		transform: translate(0, -38%);
-	}
-}
-
-/* Responsive formatting */
-@media (max-width: 1280px) {
-	#container {
-		font-size: 1.5rem;
-	}
-}
-
-@media (max-width: 960px) {
-	#container {
-		margin: 2rem;
-	}
-}
-
-@media (max-width: 640px) {
-	#top {
-		font-size: 1em;
-	}
-}
-
-@media (max-width: 320px) {
-	#top {
-		font-size: 0.76em;
 	}
 }
