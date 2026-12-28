@@ -31,6 +31,9 @@ body {
 	font-family: 'Franklin Gothic', sans-serif;
 	margin: 0;
 	min-height: 100svh;
+	text-align: justify;
+	text-justify: inter-character;
+	word-spacing: 0.24em;
 }
 
 .active {
@@ -246,10 +249,11 @@ textarea {
 	letter-spacing: -0.02em;
 	line-height: 1.32;
 	opacity: 0;
-	text-align: justify;
+	text-justify: auto;
 	text-shadow: 0 0 0.057em;
 	transform: translate(-0.01em, 0);
 	width: 13.4em;
+	word-spacing: initial;
 }
 
 /* Star Wars */
@@ -306,13 +310,6 @@ textarea {
 	line-height: 1.2;
 	margin-bottom: 1.43em;
 	transform: translate(-0.005em, 0);
-
-	&,
-	textarea {
-		text-align: justify;
-		text-justify: inter-character;
-		word-spacing: 0.24em;
-	}
 }
 
 /* Keyframes */
