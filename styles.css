@@ -99,12 +99,6 @@ textarea,
 	width: 100%;
 }
 
-.inter-character-justify {
-	text-align: justify;
-	text-justify: inter-character;
-	word-spacing: 0.24em;
-}
-
 .nowrap {
 	white-space: nowrap;
 }
@@ -312,6 +306,13 @@ textarea {
 	line-height: 1.2;
 	margin-bottom: 1.43em;
 	transform: translate(-0.005em, 0);
+
+	&,
+	textarea {
+		text-align: justify;
+		text-justify: inter-character;
+		word-spacing: 0.24em;
+	}
 }
 
 /* Keyframes */
