@@ -49,9 +49,8 @@ form.addEventListener('submit', event => {
 	viewbox.append(introScreenCard, logoScreenCard, textCrawlScreenCard);
 	audio.before(viewbox);
 	audio.play();
-	document.body.classList.add('active');
 	setTimeout(() => {
-		location.reload();
+		viewbox.remove();
 	}, 95000);
 });
 

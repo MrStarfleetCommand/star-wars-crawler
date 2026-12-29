@@ -31,16 +31,9 @@ body {
 	font-family: 'Franklin Gothic', sans-serif;
 	margin: 0;
 	min-height: 100svh;
-}
 
-.active {
-	background-color: #000000;
-
-	.screen-card:has(> #intro),
-	#intro,
-	#logo,
-	#text-crawl {
-		animation-play-state: running;
+	&:has(> #viewbox) {
+		background-color: #000000;
 	}
 }
 
@@ -65,7 +58,7 @@ textarea,
 	transition-property: font-size, margin;
 	width: 100%;
 
-	.active > & {
+	&:has(+ #viewbox) {
 		display: none;
 	}
 
@@ -92,10 +85,6 @@ textarea,
 	position: relative;
 	user-select: none;
 	width: min(100svw, 240svh);
-
-	:not(.active) > & {
-		display: none;
-	}
 }
 
 .screen-card {
@@ -230,7 +219,6 @@ textarea {
 .screen-card:has(> #intro) {
 	animation-duration: 9s;
 	animation-name: background;
-	animation-play-state: paused;
 	background-color: #000000;
 	opacity: 0;
 }
@@ -240,7 +228,6 @@ textarea {
 	animation-delay: 1s;
 	animation-duration: 6s;
 	animation-name: intro;
-	animation-play-state: paused;
 	animation-timing-function: linear;
 	color: var(--blue);
 	filter: blur(0.0057em);
@@ -261,7 +248,6 @@ textarea {
 	animation-delay: 9s;
 	animation-duration: 15s;
 	animation-name: logo;
-	animation-play-state: paused;
 	animation-timing-function: cubic-bezier(0, 0, 0, 1);
 	filter: blur(0.016em);
 	height: 13em;
@@ -278,7 +264,6 @@ textarea {
 	animation-delay: 9s;
 	animation-duration: 82s;
 	animation-name: text-crawl;
-	animation-play-state: paused;
 	animation-timing-function: linear;
 	filter: blur(0.0052em);
 	font-family: 'Trade Gothic', sans-serif;
