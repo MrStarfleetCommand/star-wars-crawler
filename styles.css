@@ -106,10 +106,6 @@ textarea,
 	width: 100%;
 }
 
-.nowrap {
-	white-space: nowrap;
-}
-
 cite {
 	font-style: normal;
 }
@@ -202,7 +198,7 @@ textarea {
 	text-transform: uppercase;
 }
 
-#main-text-field {
+#main-field {
 	min-height: 12.8em;
 	resize: vertical;
 }
