@@ -1,4 +1,5 @@
 import defaultText from './default-text.json' with {type: 'json'};
+const audio = document.querySelector('audio');
 const form = document.querySelector('form');
 form.intro.value = defaultText.intro;
 form.episode.value = defaultText.episode;
@@ -16,7 +17,6 @@ form.addEventListener('submit', event => {
 	const textCrawl = document.createElement('div');
 	const textCrawlScreenCard = document.createElement('div');
 	const viewbox = document.createElement('div');
-	const audio = document.querySelector('audio');
 
 	intro.id = 'intro';
 	intro.append(textProcessor(formData.intro));
